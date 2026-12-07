@@ -13,7 +13,7 @@ A curated, research-focused catalogue of public datasets for artificial intellig
 - Documents access and metadata limitations.
 - Suggests publishable research uses rather than only listing downloads.
 
-The machine-readable catalogue is in [`datasets.csv`](datasets.csv). It currently tracks **32 resources**, including core oral-specific datasets, adjacent head-and-neck multimodal cohorts, evolving repositories, and derivative resources that require provenance caution.
+The machine-readable catalogue is in [`datasets.csv`](datasets.csv). It currently tracks **33 resources**, including core oral-specific datasets, adjacent head-and-neck multimodal cohorts, evolving repositories, and derivative resources that require provenance caution.
 
 ## Recommended datasets by research task
 
@@ -32,6 +32,7 @@ The machine-readable catalogue is in [`datasets.csv`](datasets.csv). It currentl
 | Multimodal dental AI | COde | Longitudinal vision-language modelling and patient-level leakage analysis |
 | Dysplasia and OPMD histopathology | NDB-UFES + IISc OPMD WSI | Case-level dysplasia grading and progression-risk research |
 | Tumour segmentation | OCDC | WSI-held-out OSCC tumour segmentation |
+| Tumour–nerve and PNI segmentation | TIPHE | External validation of spatial innervation phenotypes and PNI-aware prognosis |
 | Multimodal cancer prognosis | TCGA-HNSC + CPTAC-HNSCC + HANCOCK | Oral-subsite-filtered external validation and survival modelling |
 
 ## Current priority project
@@ -61,6 +62,7 @@ Recommended title:
 
 ### Histopathology
 
+- **TIPHE** — 85 de-identified H&E whole-slide images from 85 patients with primary OSCC treated at the Hospital of Stomatology, Xi’an Jiaotong University, China. Pixel-level annotations cover tumour epithelium, nerves, PNI-positive nerves, N1 invasion, N2 direct contact, N3 non-contact relationships and valid image regions; paired S100-stained serial sections supported nerve annotation. Case UUIDs link each WSI to age, sex, primary site, TNM/AJCC stage and PNI variables, and predefined five-fold assignments preserve patient-level separation. The public Science Data Bank release is CC BY 4.0. Limitations are the single-centre 85-patient cohort, inclusion of six skin and one hypopharyngeal primary, absence of external-centre validation and the need to keep all derived patches grouped by WSI. [Dataset](https://doi.org/10.57760/sciencedb.45790) · [Paper](https://doi.org/10.1038/s41597-026-08686-y) · [Code](https://github.com/CuiHao1714/tumor_innervation_benchmark_code)
 - **Alexandria OSCC** — 1,714 H&E fields from 115 cases at 100× and 400×. [Dataset](https://doi.org/10.17632/7m9zkcx539.1) · [Descriptor](https://doi.org/10.59275/j.melba.2026-273d)
 
   **DOI correction:** the MELBA webpage/PDF may display `10.17632/7m9zkcx539.1.163`. That string is malformed and returns “DOI not found.” The verified dataset DOI is [`10.17632/7m9zkcx539.1`](https://doi.org/10.17632/7m9zkcx539.1).
